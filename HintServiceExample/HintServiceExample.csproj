@@ -12,11 +12,11 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="Northwood.LabAPI" Version="1.1.7"/>
     </ItemGroup>
 
     <ItemGroup>
-        <Reference Include="Assembly-CSharp" HintPath="$(sl_references)\Assembly-CSharp.dll" Private="False"/>
+        <Reference Include="LabApi" HintPath="$(sl_references)\LabApi.dll" Private="false"/>
+        <Reference Include="Northwood.SCPSL" HintPath="$(sl_references)\Northwood.SCPSL.dll" Private="False"/>
         <Reference Include="UnityEngine.CoreModule" HintPath="$(sl_references)\UnityEngine.CoreModule.dll" Private="False"/>
     </ItemGroup>
 

@@ -21,7 +21,7 @@ internal class Plugin : LabApi.Loader.Features.Plugins.Plugin
 
     public override string Author => "MeowServer";
 
-    public override Version Version => new(7, 0, 0);
+    public override Version Version => new(8, 0, 0, 1);
 
     public override Version RequiredApiVersion => new(LabApiProperties.CompiledVersion);
 

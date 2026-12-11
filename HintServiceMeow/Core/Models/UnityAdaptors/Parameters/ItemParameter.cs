@@ -1,3 +1,4 @@
+using InventorySystem.Items;
 using Hints;
 using HintServiceMeow.Core.Interface;
 

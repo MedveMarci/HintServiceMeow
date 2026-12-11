@@ -25,7 +25,7 @@ public class Plugin : LabApi.Loader.Features.Plugins.Plugin
 
     public override string Description => "A example plugin for HSM";
 
-    public override Version Version { get; } = new(6, 0, 0);
+    public override Version Version { get; } = new(8, 0, 0, 1);
 
     public override Version RequiredApiVersion { get; } = Version.Parse(LabApiProperties.CompiledVersion);
 

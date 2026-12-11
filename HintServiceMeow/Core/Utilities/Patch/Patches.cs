@@ -24,7 +24,7 @@ internal static class Patches
         "HarmonyLib",
         "LabApi",
         "Northwood",
-        "Assembly-CSharp",
+        "Northwood.SCPSL",
         "Mirror",
         "UnityEngine",
         "Unity.",

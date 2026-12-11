@@ -15,23 +15,26 @@
         <PackageIcon>logo.png</PackageIcon>
         <PackageReadmeFile>README.md</PackageReadmeFile>
         <PackageTags>hsm, scpsl, labapi</PackageTags>
-        <AssemblyVersion>6.0.0.0</AssemblyVersion>
-        <FileVersion>6.0.0.0</FileVersion>
+        <AssemblyVersion>8.0.0.1</AssemblyVersion>
+        <FileVersion>8.0.0.1</FileVersion>
         <Title>Hint Service Meow</Title>
-        <Version>6.0.0.0</Version>
+        <Version>8.0.0.1</Version>
         <Platforms>x64</Platforms>
+        <NuGetAuditMode>direct</NuGetAuditMode>
+        <WarningsNotAsErrors>$(WarningsNotAsErrors);NU1901;NU1902;NU1903;NU1904</WarningsNotAsErrors>
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="Northwood.LabAPI" Version="1.1.7" IncludeAssets="compile" PrivateAssets="all"/>
-        <PackageReference Include="Lib.Harmony" Version="2.2.2" IncludeAssets="compile" PrivateAssets="all"/>
+        <PackageReference Include="Lib.Harmony" Version="2.4.3" IncludeAssets="compile" PrivateAssets="all" />
         <PackageReference Include="System.Net.Http" Version="4.3.4"/>
-        <PackageReference Include="System.Text.Json" Version="9.0.4"/>
+        <PackageReference Include="System.Text.Json" Version="10.0.0"/>
     </ItemGroup>
 
     <ItemGroup>
-        <Reference Include="Assembly-CSharp" HintPath="$(sl_references)\Assembly-CSharp.dll"/>
-        <Reference Include="Assembly-CSharp-firstpass" HintPath="$(sl_references)\Assembly-CSharp-firstpass.dll"/>
+        <Reference Include="LabApi" HintPath="$(sl_references)\LabApi.dll" Private="false"/>
+        <Reference Include="YamlDotNet" HintPath="$(sl_references)\YamlDotNet.dll" Private="false"/>
+        <Reference Include="Northwood.SCPSL" HintPath="$(sl_references)\Northwood.SCPSL.dll"/>
+        <Reference Include="DigitalDust" HintPath="$(sl_references)\DigitalDust.dll"/>
         <Reference Include="CommandSystem.Core" HintPath="$(sl_references)\CommandSystem.Core.dll" Private="False"/>
         <Reference Include="Mirror" HintPath="$(sl_references)\Mirror.dll" Private="False"/>
         <Reference Include="UnityEngine.CoreModule" HintPath="$(sl_references)\UnityEngine.CoreModule.dll" Private="False"/>
