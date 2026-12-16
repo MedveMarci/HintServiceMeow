@@ -15,10 +15,10 @@
         <PackageIcon>logo.png</PackageIcon>
         <PackageReadmeFile>README.md</PackageReadmeFile>
         <PackageTags>hsm, scpsl, labapi</PackageTags>
-        <AssemblyVersion>8.0.0.1</AssemblyVersion>
-        <FileVersion>8.0.0.1</FileVersion>
+        <AssemblyVersion>7.1.0.1</AssemblyVersion>
+        <FileVersion>7.1.0.1</FileVersion>
         <Title>Hint Service Meow</Title>
-        <Version>8.0.0.1</Version>
+        <Version>7.1.0.1</Version>
         <Platforms>x64</Platforms>
         <NuGetAuditMode>direct</NuGetAuditMode>
         <WarningsNotAsErrors>$(WarningsNotAsErrors);NU1901;NU1902;NU1903;NU1904</WarningsNotAsErrors>
@@ -28,10 +28,10 @@
         <PackageReference Include="Lib.Harmony" Version="2.4.3" IncludeAssets="compile" PrivateAssets="all" />
         <PackageReference Include="System.Net.Http" Version="4.3.4"/>
         <PackageReference Include="System.Text.Json" Version="10.0.0"/>
+        <PackageReference Include="Northwood.LabAPI" Version="2.0.0-beta.2" />
     </ItemGroup>
 
     <ItemGroup>
-        <Reference Include="LabApi" HintPath="$(sl_references)\LabApi.dll" Private="false"/>
         <Reference Include="YamlDotNet" HintPath="$(sl_references)\YamlDotNet.dll" Private="false"/>
         <Reference Include="Northwood.SCPSL" HintPath="$(sl_references)\Northwood.SCPSL.dll"/>
         <Reference Include="DigitalDust" HintPath="$(sl_references)\DigitalDust.dll"/>

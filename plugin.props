@@ -19,10 +19,10 @@
         <PublicBeta>false</PublicBeta>
         <Nullable>enable</Nullable>
 
-        <HarmonyVersion>2.3.6</HarmonyVersion>
+        <HarmonyVersion>2.4.3</HarmonyVersion>
         <YamlDotNetVersion>11.0.1</YamlDotNetVersion>
         <StyleCopVersion>1.1.118</StyleCopVersion>
-        <LabAPIVersion>1.7.0</LabAPIVersion>
+        <LabAPIVersion>2.0.0-beta.2</LabAPIVersion>
 
         <Copyright>Copyright © $(Authors) 2020 - $([System.DateTime]::Now.ToString("yyyy"))</Copyright>
         <RepositoryType>Git</RepositoryType>
